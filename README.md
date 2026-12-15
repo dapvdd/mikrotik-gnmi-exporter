@@ -25,7 +25,7 @@ A Prometheus exporter for MikroTik RouterOS devices using gNMI (gRPC Network Man
 ### Docker Compose (Recommended)
 
 ```bash
-git clone https://github.com/<username>/mikrotik-gnmi-exporter
+git clone https://github.com/najeishere/mikrotik-gnmi-exporter
 cd mikrotik-gnmi-exporter
 
 # Configure
@@ -45,7 +45,7 @@ docker-compose up -d
 
 ```bash
 # Download from releases
-wget https://github.com/<username>/mikrotik-gnmi-exporter/releases/download/v0.1.0/mikrotik-gnmi-exporter_linux_amd64.tar.gz
+wget https://github.com/najeishere/mikrotik-gnmi-exporter/releases/download/v0.1.0/mikrotik-gnmi-exporter_linux_amd64.tar.gz
 tar xzf mikrotik-gnmi-exporter_linux_amd64.tar.gz
 
 # Run
