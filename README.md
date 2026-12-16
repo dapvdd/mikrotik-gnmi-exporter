@@ -1,5 +1,7 @@
 # MikroTik gNMI Prometheus Exporter
 
+[![CI](https://github.com/najeishere/mikrotik-gnmi-exporter/actions/workflows/ci.yml/badge.svg)](https://github.com/najeishere/mikrotik-gnmi-exporter/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/najeishere/mikrotik-gnmi-exporter)](https://github.com/najeishere/mikrotik-gnmi-exporter/releases) [![License](https://img.shields.io/github/license/najeishere/mikrotik-gnmi-exporter)](LICENSE)
+
 A Prometheus exporter for MikroTik RouterOS devices using gNMI (gRPC Network Management Interface). Collects interface counters, CPU, memory, and uptime metrics.
 
 ## Features
@@ -33,7 +35,7 @@ cp config.example.yaml config.yaml
 # Edit config.yaml with your MikroTik details
 
 # Start stack (exporter + Prometheus + Grafana)
-docker-compose up -d
+docker compose up -d
 
 # Access:
 # - Prometheus: http://localhost:9090
